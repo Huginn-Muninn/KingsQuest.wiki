@@ -2,7 +2,7 @@ Welcome to the KingsQuest wiki!
 
 
 
-Allt var gert frá byrjun
+Allt var gert frá byrjun fyrir utan Tilesettið
 
 Art:
 
