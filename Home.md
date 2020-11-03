@@ -1,10 +1,11 @@
 Welcome to the KingsQuest wiki!
 
+w a s til þess að hreyfa sig bil til þess að lemja
 
-
-Allt var gert frá byrjun fyrir utan Tilesettið
+Allt var gert frá byrjun
 
 Art:
+Tile mappið er ekki upprunalegt & er tímabundið
 
 Tómas:
 
