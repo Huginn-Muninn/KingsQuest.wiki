@@ -20,4 +20,4 @@ https://www.piskelapp.com/user/5668117949186048
 
 <br>
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/XrQuNrEl-Hc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![IMAGE ALT TEXT](https://www.youtube.com/watch?v=XrQuNrEl-Hc&feature=youtu.be "Besti leikur sem heimurinn hefur séð")
