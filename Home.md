@@ -20,4 +20,4 @@ https://www.piskelapp.com/user/5668117949186048
 
 <br>
 
-[![IMAGE ALT TEXT](https://www.youtube.com/watch?v=XrQuNrEl-Hc&feature=youtu.be "Besti leikur sem heimurinn hefur séð")
+[![Link á vídeóið](https://www.youtube.com/watch?v=XrQuNrEl-Hc&feature=youtu.be "Besti leikur sem heimurinn hefur séð")
