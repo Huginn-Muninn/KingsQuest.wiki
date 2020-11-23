@@ -19,5 +19,9 @@ Guðjón:
 https://www.piskelapp.com/user/5668117949186048
 
 <br>
+<br>
+<br>
+Myndin er linkur
+<br>
 
 [![Link á vídeóið](https://i.imgur.com/f8eWvyu.png)](https://www.youtube.com/watch?v=XrQuNrEl-Hc&feature=youtu.be "Besti leikur sem heimurinn hefur séð")
