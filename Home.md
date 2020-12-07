@@ -1,6 +1,6 @@
 Welcome to the KingsQuest wiki!
 
-Sorrý en við gátum ekki komið buildinu á github útaf fjölda skjala <br>
+Það er bókstaflega ómögulegt að koma buildi á github útaf fjölda skjala og stærðar.
 Myndbandið er tekið upp í nýjustu gerð leiksins.
 
 w a s til þess að hreyfa sig bil til þess að lemja
@@ -8,7 +8,7 @@ w a s til þess að hreyfa sig bil til þess að lemja
 Allt var gert frá byrjun
 
 Art:
-Tile mappið er ekki upprunalegt & er tímabundið
+Tile mappið er ekki upprunalegt
 
 Tómas:
 
